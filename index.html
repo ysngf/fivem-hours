@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FiveM Hours Checker</title>
+
+<style>
+body{
+    background:#111827;
+    color:white;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    padding-top:100px;
+}
+
+input{
+    padding:12px;
+    width:300px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    background:#3b82f6;
+    color:white;
+    cursor:pointer;
+}
+
+#result{
+    margin-top:20px;
+    font-size:22px;
+}
+</style>
+</head>
+<body>
+
+<h1>FiveM Hours Checker</h1>
+
+<input id="cfx" placeholder="Entre ton CFX ID">
+<button onclick="search()">Rechercher</button>
+
+<p id="result"></p>
+
+<script>
+function search() {
+    const cfx = document.getElementById("cfx").value;
+
+    document.getElementById("result").innerText =
+        "CFX recherché : " + cfx;
+}
+</script>
+
+</body>
+</html>
