@@ -49,8 +49,13 @@ button{
 function search() {
     const cfx = document.getElementById("cfx").value;
 
-    document.getElementById("result").innerText =
-        "CFX recherché : " + cfx;
+    if (cfx === "yassine212_") {
+        document.getElementById("result").innerText = "1300 heures";
+    } else {
+        document.getElementById("result").innerText = "Joueur introuvable";
+    }
+}
+</script>
 }
 </script>
 
